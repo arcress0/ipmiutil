@@ -45,7 +45,6 @@
 #ifdef WIN32
 #include <windows.h>
 #include <winsock.h>
-#include <stdlib.h>
 #define uint8_t   unsigned char
 #define uint16_t  unsigned short
 #define uint32_t  unsigned int
@@ -67,6 +66,7 @@ typedef uint32_t    socklen_t;
 #endif
 #endif
 #include <stdio.h>
+#include <stdlib.h>
 #include <stdarg.h>
 #include <string.h>
 #include <time.h>
